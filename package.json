@@ -2,7 +2,7 @@
   "name": "@rhinestone/modulekit",
   "version": "0.5.9",
   "description": "A development kit for building and testing smart account modules.",
-  "license": "GPL-3.0",
+  "license": "MIT",
   "author": {
     "name": "Rhinestone",
     "url": "https://www.rhinestone.dev"
